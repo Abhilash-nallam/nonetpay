@@ -24,8 +24,7 @@
     "updates": {
       "enabled": true,
       "checkAutomatically": "ON_LOAD",
-      "fallbackToCacheTimeout": 0,
-      "url": "https://u.expo.dev/04815925-e5d8-4003-b2ee-7b5fcbd00892"
+      "fallbackToCacheTimeout": 0
     },
     "runtimeVersion": {
       "policy": "appVersion"
@@ -85,12 +84,9 @@
       "typedRoutes": true
     },
     "extra": {
-      "router": {},
-      "eas": {
-        "projectId": "04815925-e5d8-4003-b2ee-7b5fcbd00892"
-      }
+      "router": {}
     },
-    "owner": "mujju-212",
+    "owner": "abhilash122",
     "ios": {
       "infoPlist": {
         "LSApplicationQueriesSchemes": [
