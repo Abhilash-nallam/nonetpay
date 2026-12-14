@@ -7,11 +7,7 @@
     "scheme": "offlinepay",
     "userInterfaceStyle": "automatic",
     "icon": "./assets/images/nnplogo.png",
-    "platforms": [
-      "ios",
-      "android",
-      "web"
-    ],
+    "platforms": ["ios", "android", "web"],
     "splash": {
       "image": "./assets/images/nnplogo.png",
       "resizeMode": "contain",
@@ -24,7 +20,8 @@
     "updates": {
       "enabled": true,
       "checkAutomatically": "ON_LOAD",
-      "fallbackToCacheTimeout": 0
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/680b07db-0f76-433b-8369-cdbf9d25ec1d"
     },
     "runtimeVersion": {
       "policy": "appVersion"
@@ -84,16 +81,15 @@
       "typedRoutes": true
     },
     "extra": {
-      "router": {}
+      "router": {},
+      "eas": {
+        "projectId": "680b07db-0f76-433b-8369-cdbf9d25ec1d"
+      }
     },
     "owner": "abhilash122",
     "ios": {
       "infoPlist": {
-        "LSApplicationQueriesSchemes": [
-          "tez",
-          "phonepe",
-          "paytmmp"
-        ]
+        "LSApplicationQueriesSchemes": ["tez", "phonepe", "paytmmp"]
       }
     }
   }
