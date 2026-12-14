@@ -35,6 +35,20 @@ jobs:
           eas-version: latest
           token: ${{ secrets.EXPO_TOKEN }}
 
+      - name: Validate Expo account configuration
+        env:
+          EXPO_ACCOUNT: ${{ vars.EXPO_ACCOUNT }}
+        run: |
+          if [ -z "$EXPO_ACCOUNT" ]; then
+            echo "::error::Set the EXPO_ACCOUNT repository variable to your Expo account username."
+            exit 1
+          fi
+
+      - name: Link project to your Expo account
+        env:
+          EXPO_ACCOUNT: ${{ vars.EXPO_ACCOUNT }}
+        run: eas init --force --non-interactive --account "$EXPO_ACCOUNT"
+
       - name: Install dependencies
         run: npm ci
 
